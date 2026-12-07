@@ -1,0 +1,212 @@
+[
+  {
+    "text": "Lanjut",
+    "startMs": 420,
+    "endMs": 860,
+    "timestampMs": 640,
+    "confidence": null
+  },
+  {
+    "text": " C",
+    "startMs": 860,
+    "endMs": 1240,
+    "timestampMs": 1050,
+    "confidence": null
+  },
+  {
+    "text": " langkah",
+    "startMs": 1240,
+    "endMs": 1660,
+    "timestampMs": 1450,
+    "confidence": null
+  },
+  {
+    "text": " menggamer",
+    "startMs": 1660,
+    "endMs": 2320,
+    "timestampMs": 1990,
+    "confidence": null
+  },
+  {
+    "text": " IRD.",
+    "startMs": 2320,
+    "endMs": 3000,
+    "timestampMs": 2660,
+    "confidence": null
+  },
+  {
+    "text": " Mula",
+    "startMs": 3160,
+    "endMs": 3540,
+    "timestampMs": 3350,
+    "confidence": null
+  },
+  {
+    "text": " dengan",
+    "startMs": 3540,
+    "endMs": 3820,
+    "timestampMs": 3680,
+    "confidence": null
+  },
+  {
+    "text": " mengidentifikasi",
+    "startMs": 3820,
+    "endMs": 4600,
+    "timestampMs": 4210,
+    "confidence": null
+  },
+  {
+    "text": " seluruh",
+    "startMs": 4600,
+    "endMs": 5040,
+    "timestampMs": 4820,
+    "confidence": null
+  },
+  {
+    "text": " entity",
+    "startMs": 5040,
+    "endMs": 5680,
+    "timestampMs": 5360,
+    "confidence": null
+  },
+  {
+    "text": " dari",
+    "startMs": 5680,
+    "endMs": 5920,
+    "timestampMs": 5800,
+    "confidence": null
+  },
+  {
+    "text": " studi",
+    "startMs": 5920,
+    "endMs": 6360,
+    "timestampMs": 6140,
+    "confidence": null
+  },
+  {
+    "text": " kasus,",
+    "startMs": 6360,
+    "endMs": 7000,
+    "timestampMs": 6680,
+    "confidence": null
+  },
+  {
+    "text": " tentukan",
+    "startMs": 7260,
+    "endMs": 7940,
+    "timestampMs": 7600,
+    "confidence": null
+  },
+  {
+    "text": " atribut",
+    "startMs": 7940,
+    "endMs": 8480,
+    "timestampMs": 8210,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 8480,
+    "endMs": 8740,
+    "timestampMs": 8610,
+    "confidence": null
+  },
+  {
+    "text": " primariki",
+    "startMs": 8740,
+    "endMs": 9480,
+    "timestampMs": 9110,
+    "confidence": null
+  },
+  {
+    "text": " di",
+    "startMs": 9480,
+    "endMs": 9760,
+    "timestampMs": 9620,
+    "confidence": null
+  },
+  {
+    "text": " setiap",
+    "startMs": 9760,
+    "endMs": 10740,
+    "timestampMs": 10250,
+    "confidence": null
+  },
+  {
+    "text": " entity,",
+    "startMs": 10740,
+    "endMs": 11000,
+    "timestampMs": 10870,
+    "confidence": null
+  },
+  {
+    "text": " hubungkan",
+    "startMs": 11780,
+    "endMs": 12500,
+    "timestampMs": 12140,
+    "confidence": null
+  },
+  {
+    "text": " entity",
+    "startMs": 12500,
+    "endMs": 13040,
+    "timestampMs": 12770,
+    "confidence": null
+  },
+  {
+    "text": " dengan",
+    "startMs": 13040,
+    "endMs": 13400,
+    "timestampMs": 13220,
+    "confidence": null
+  },
+  {
+    "text": " kata",
+    "startMs": 13400,
+    "endMs": 13740,
+    "timestampMs": 13570,
+    "confidence": null
+  },
+  {
+    "text": " kerja",
+    "startMs": 13740,
+    "endMs": 14040,
+    "timestampMs": 13890,
+    "confidence": null
+  },
+  {
+    "text": " relasi,",
+    "startMs": 14040,
+    "endMs": 14600,
+    "timestampMs": 14320,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 15280,
+    "endMs": 15680,
+    "timestampMs": 15480,
+    "confidence": null
+  },
+  {
+    "text": " tentukan",
+    "startMs": 15680,
+    "endMs": 16260,
+    "timestampMs": 15970,
+    "confidence": null
+  },
+  {
+    "text": " derajat",
+    "startMs": 16260,
+    "endMs": 16820,
+    "timestampMs": 16540,
+    "confidence": null
+  },
+  {
+    "text": " kriminalitasnya.",
+    "startMs": 16820,
+    "endMs": 18000,
+    "timestampMs": 17410,
+    "confidence": null
+  }
+]

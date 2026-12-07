@@ -1,0 +1,1122 @@
+[
+  {
+    "text": "lanjut",
+    "startMs": 1520,
+    "endMs": 2000,
+    "timestampMs": 1760,
+    "confidence": null
+  },
+  {
+    "text": " ke",
+    "startMs": 2000,
+    "endMs": 2740,
+    "timestampMs": 2370,
+    "confidence": null
+  },
+  {
+    "text": " 4",
+    "startMs": 2740,
+    "endMs": 3060,
+    "timestampMs": 2900,
+    "confidence": null
+  },
+  {
+    "text": " mengenal",
+    "startMs": 3060,
+    "endMs": 3520,
+    "timestampMs": 3290,
+    "confidence": null
+  },
+  {
+    "text": " perintah",
+    "startMs": 3520,
+    "endMs": 4260,
+    "timestampMs": 3890,
+    "confidence": null
+  },
+  {
+    "text": " DDL,",
+    "startMs": 4260,
+    "endMs": 5580,
+    "timestampMs": 4920,
+    "confidence": null
+  },
+  {
+    "text": " DML",
+    "startMs": 5640,
+    "endMs": 6320,
+    "timestampMs": 5980,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 6320,
+    "endMs": 6600,
+    "timestampMs": 6460,
+    "confidence": null
+  },
+  {
+    "text": " DCL",
+    "startMs": 6600,
+    "endMs": 7160,
+    "timestampMs": 6880,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 7160,
+    "endMs": 7500,
+    "timestampMs": 7330,
+    "confidence": null
+  },
+  {
+    "text": " basis",
+    "startMs": 7500,
+    "endMs": 7820,
+    "timestampMs": 7660,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 7820,
+    "endMs": 8000,
+    "timestampMs": 7910,
+    "confidence": null
+  },
+  {
+    "text": " perancangan",
+    "startMs": 9040,
+    "endMs": 9620,
+    "timestampMs": 9330,
+    "confidence": null
+  },
+  {
+    "text": " IRD",
+    "startMs": 9620,
+    "endMs": 10300,
+    "timestampMs": 9960,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 10300,
+    "endMs": 10560,
+    "timestampMs": 10430,
+    "confidence": null
+  },
+  {
+    "text": " tabel",
+    "startMs": 10560,
+    "endMs": 10940,
+    "timestampMs": 10750,
+    "confidence": null
+  },
+  {
+    "text": " hasil",
+    "startMs": 10940,
+    "endMs": 11240,
+    "timestampMs": 11090,
+    "confidence": null
+  },
+  {
+    "text": " normalisasi",
+    "startMs": 11240,
+    "endMs": 12020,
+    "timestampMs": 11630,
+    "confidence": null
+  },
+  {
+    "text": " kemudian",
+    "startMs": 12020,
+    "endMs": 12560,
+    "timestampMs": 12290,
+    "confidence": null
+  },
+  {
+    "text": " di",
+    "startMs": 12560,
+    "endMs": 12780,
+    "timestampMs": 12670,
+    "confidence": null
+  },
+  {
+    "text": " implementasikan",
+    "startMs": 12780,
+    "endMs": 13500,
+    "timestampMs": 13140,
+    "confidence": null
+  },
+  {
+    "text": " ke",
+    "startMs": 13500,
+    "endMs": 13780,
+    "timestampMs": 13640,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 13780,
+    "endMs": 14000,
+    "timestampMs": 13890,
+    "confidence": null
+  },
+  {
+    "text": " DBS",
+    "startMs": 14000,
+    "endMs": 15020,
+    "timestampMs": 14510,
+    "confidence": null
+  },
+  {
+    "text": " menggunakan",
+    "startMs": 15020,
+    "endMs": 15660,
+    "timestampMs": 15340,
+    "confidence": null
+  },
+  {
+    "text": " bahasa",
+    "startMs": 15660,
+    "endMs": 16380,
+    "timestampMs": 16020,
+    "confidence": null
+  },
+  {
+    "text": " standard",
+    "startMs": 16380,
+    "endMs": 17000,
+    "timestampMs": 16690,
+    "confidence": null
+  },
+  {
+    "text": " yaitu",
+    "startMs": 17140,
+    "endMs": 17840,
+    "timestampMs": 17490,
+    "confidence": null
+  },
+  {
+    "text": " SQL",
+    "startMs": 17840,
+    "endMs": 18540,
+    "timestampMs": 18190,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 18540,
+    "endMs": 18840,
+    "timestampMs": 18690,
+    "confidence": null
+  },
+  {
+    "text": " Structured",
+    "startMs": 18840,
+    "endMs": 20180,
+    "timestampMs": 19510,
+    "confidence": null
+  },
+  {
+    "text": " Language",
+    "startMs": 20180,
+    "endMs": 21440,
+    "timestampMs": 20810,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 21440,
+    "endMs": 21660,
+    "timestampMs": 21550,
+    "confidence": null
+  },
+  {
+    "text": " dibagi",
+    "startMs": 21660,
+    "endMs": 22180,
+    "timestampMs": 21920,
+    "confidence": null
+  },
+  {
+    "text": " menjadi",
+    "startMs": 22180,
+    "endMs": 22720,
+    "timestampMs": 22450,
+    "confidence": null
+  },
+  {
+    "text": " 3",
+    "startMs": 22720,
+    "endMs": 23000,
+    "timestampMs": 22860,
+    "confidence": null
+  },
+  {
+    "text": " kelompok",
+    "startMs": 23000,
+    "endMs": 23680,
+    "timestampMs": 23340,
+    "confidence": null
+  },
+  {
+    "text": " perintah",
+    "startMs": 23680,
+    "endMs": 24080,
+    "timestampMs": 23880,
+    "confidence": null
+  },
+  {
+    "text": " utama",
+    "startMs": 24080,
+    "endMs": 25160,
+    "timestampMs": 24620,
+    "confidence": null
+  },
+  {
+    "text": " pertama",
+    "startMs": 25740,
+    "endMs": 26100,
+    "timestampMs": 25920,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 26100,
+    "endMs": 26580,
+    "timestampMs": 26340,
+    "confidence": null
+  },
+  {
+    "text": " DDL",
+    "startMs": 26580,
+    "endMs": 27260,
+    "timestampMs": 26920,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 27260,
+    "endMs": 27620,
+    "timestampMs": 27440,
+    "confidence": null
+  },
+  {
+    "text": " Data",
+    "startMs": 27620,
+    "endMs": 27980,
+    "timestampMs": 27800,
+    "confidence": null
+  },
+  {
+    "text": " Definition",
+    "startMs": 27980,
+    "endMs": 28000,
+    "timestampMs": 27990,
+    "confidence": null
+  },
+  {
+    "text": " Language",
+    "startMs": 28700,
+    "endMs": 29200,
+    "timestampMs": 28950,
+    "confidence": null
+  },
+  {
+    "text": " fungsi",
+    "startMs": 29320,
+    "endMs": 29700,
+    "timestampMs": 29510,
+    "confidence": null
+  },
+  {
+    "text": " utama",
+    "startMs": 29700,
+    "endMs": 30440,
+    "timestampMs": 30070,
+    "confidence": null
+  },
+  {
+    "text": " membangun,",
+    "startMs": 30440,
+    "endMs": 31280,
+    "timestampMs": 30860,
+    "confidence": null
+  },
+  {
+    "text": " mengubah",
+    "startMs": 31360,
+    "endMs": 31940,
+    "timestampMs": 31650,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 31940,
+    "endMs": 32000,
+    "timestampMs": 31970,
+    "confidence": null
+  },
+  {
+    "text": " menghapus",
+    "startMs": 32140,
+    "endMs": 32720,
+    "timestampMs": 32430,
+    "confidence": null
+  },
+  {
+    "text": " struktur",
+    "startMs": 32980,
+    "endMs": 33740,
+    "timestampMs": 33360,
+    "confidence": null
+  },
+  {
+    "text": " kerangka",
+    "startMs": 33740,
+    "endMs": 34620,
+    "timestampMs": 34180,
+    "confidence": null
+  },
+  {
+    "text": " database",
+    "startMs": 34620,
+    "endMs": 35000,
+    "timestampMs": 34810,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 35100,
+    "endMs": 35420,
+    "timestampMs": 35260,
+    "confidence": null
+  },
+  {
+    "text": " table",
+    "startMs": 35420,
+    "endMs": 35900,
+    "timestampMs": 35660,
+    "confidence": null
+  },
+  {
+    "text": " contoh",
+    "startMs": 36120,
+    "endMs": 36520,
+    "timestampMs": 36320,
+    "confidence": null
+  },
+  {
+    "text": " perintah",
+    "startMs": 36520,
+    "endMs": 37200,
+    "timestampMs": 36860,
+    "confidence": null
+  },
+  {
+    "text": " per",
+    "startMs": 37200,
+    "endMs": 37400,
+    "timestampMs": 37300,
+    "confidence": null
+  },
+  {
+    "text": " SKL",
+    "startMs": 37400,
+    "endMs": 37980,
+    "timestampMs": 37690,
+    "confidence": null
+  },
+  {
+    "text": " itu",
+    "startMs": 37980,
+    "endMs": 38440,
+    "timestampMs": 38210,
+    "confidence": null
+  },
+  {
+    "text": " create,",
+    "startMs": 38440,
+    "endMs": 39140,
+    "timestampMs": 38790,
+    "confidence": null
+  },
+  {
+    "text": " alter,",
+    "startMs": 39360,
+    "endMs": 39880,
+    "timestampMs": 39620,
+    "confidence": null
+  },
+  {
+    "text": " drop",
+    "startMs": 40220,
+    "endMs": 40600,
+    "timestampMs": 40410,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 40600,
+    "endMs": 41000,
+    "timestampMs": 40800,
+    "confidence": null
+  },
+  {
+    "text": " turn",
+    "startMs": 41140,
+    "endMs": 41600,
+    "timestampMs": 41370,
+    "confidence": null
+  },
+  {
+    "text": " cute",
+    "startMs": 41600,
+    "endMs": 42500,
+    "timestampMs": 42050,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 42700,
+    "endMs": 42840,
+    "timestampMs": 42770,
+    "confidence": null
+  },
+  {
+    "text": " kedua",
+    "startMs": 42840,
+    "endMs": 43180,
+    "timestampMs": 43010,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 43180,
+    "endMs": 43440,
+    "timestampMs": 43310,
+    "confidence": null
+  },
+  {
+    "text": " DML",
+    "startMs": 43440,
+    "endMs": 44080,
+    "timestampMs": 43760,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 44080,
+    "endMs": 44360,
+    "timestampMs": 44220,
+    "confidence": null
+  },
+  {
+    "text": " Data",
+    "startMs": 44360,
+    "endMs": 44660,
+    "timestampMs": 44510,
+    "confidence": null
+  },
+  {
+    "text": " Manipulation",
+    "startMs": 44660,
+    "endMs": 45480,
+    "timestampMs": 45070,
+    "confidence": null
+  },
+  {
+    "text": " Language",
+    "startMs": 45480,
+    "endMs": 46000,
+    "timestampMs": 45740,
+    "confidence": null
+  },
+  {
+    "text": " fungsi",
+    "startMs": 46240,
+    "endMs": 46640,
+    "timestampMs": 46440,
+    "confidence": null
+  },
+  {
+    "text": " utama",
+    "startMs": 46640,
+    "endMs": 47040,
+    "timestampMs": 46840,
+    "confidence": null
+  },
+  {
+    "text": " mengelola",
+    "startMs": 47040,
+    "endMs": 47600,
+    "timestampMs": 47320,
+    "confidence": null
+  },
+  {
+    "text": " isi",
+    "startMs": 47600,
+    "endMs": 47900,
+    "timestampMs": 47750,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 47900,
+    "endMs": 48340,
+    "timestampMs": 48120,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 48340,
+    "endMs": 48640,
+    "timestampMs": 48490,
+    "confidence": null
+  },
+  {
+    "text": " tabel",
+    "startMs": 48640,
+    "endMs": 49000,
+    "timestampMs": 48820,
+    "confidence": null
+  },
+  {
+    "text": " menambah,",
+    "startMs": 49340,
+    "endMs": 50340,
+    "timestampMs": 49840,
+    "confidence": null
+  },
+  {
+    "text": " membaca,",
+    "startMs": 50480,
+    "endMs": 51120,
+    "timestampMs": 50800,
+    "confidence": null
+  },
+  {
+    "text": " mengubah,",
+    "startMs": 51200,
+    "endMs": 51640,
+    "timestampMs": 51420,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 51680,
+    "endMs": 51860,
+    "timestampMs": 51770,
+    "confidence": null
+  },
+  {
+    "text": " menghapus",
+    "startMs": 51860,
+    "endMs": 52840,
+    "timestampMs": 52350,
+    "confidence": null
+  },
+  {
+    "text": " contoh",
+    "startMs": 53020,
+    "endMs": 53300,
+    "timestampMs": 53160,
+    "confidence": null
+  },
+  {
+    "text": " perintah",
+    "startMs": 53300,
+    "endMs": 53720,
+    "timestampMs": 53510,
+    "confidence": null
+  },
+  {
+    "text": " skillnya",
+    "startMs": 53720,
+    "endMs": 54280,
+    "timestampMs": 54000,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 54280,
+    "endMs": 54740,
+    "timestampMs": 54510,
+    "confidence": null
+  },
+  {
+    "text": " Salads,",
+    "startMs": 54740,
+    "endMs": 55500,
+    "timestampMs": 55120,
+    "confidence": null
+  },
+  {
+    "text": " Inserts,",
+    "startMs": 55880,
+    "endMs": 56440,
+    "timestampMs": 56160,
+    "confidence": null
+  },
+  {
+    "text": " Update,",
+    "startMs": 56680,
+    "endMs": 56980,
+    "timestampMs": 56830,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 57020,
+    "endMs": 57340,
+    "timestampMs": 57180,
+    "confidence": null
+  },
+  {
+    "text": " Delab",
+    "startMs": 57340,
+    "endMs": 58000,
+    "timestampMs": 57670,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 58280,
+    "endMs": 58480,
+    "timestampMs": 58380,
+    "confidence": null
+  },
+  {
+    "text": " ketiga",
+    "startMs": 58480,
+    "endMs": 59080,
+    "timestampMs": 58780,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 59080,
+    "endMs": 59440,
+    "timestampMs": 59260,
+    "confidence": null
+  },
+  {
+    "text": " DCL",
+    "startMs": 59440,
+    "endMs": 60120,
+    "timestampMs": 59780,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 60120,
+    "endMs": 60480,
+    "timestampMs": 60300,
+    "confidence": null
+  },
+  {
+    "text": " Data",
+    "startMs": 60480,
+    "endMs": 60920,
+    "timestampMs": 60700,
+    "confidence": null
+  },
+  {
+    "text": " Control",
+    "startMs": 60920,
+    "endMs": 61400,
+    "timestampMs": 61160,
+    "confidence": null
+  },
+  {
+    "text": " Language",
+    "startMs": 61400,
+    "endMs": 62000,
+    "timestampMs": 61700,
+    "confidence": null
+  },
+  {
+    "text": " mengatur",
+    "startMs": 62180,
+    "endMs": 62640,
+    "timestampMs": 62410,
+    "confidence": null
+  },
+  {
+    "text": " hak",
+    "startMs": 62640,
+    "endMs": 62920,
+    "timestampMs": 62780,
+    "confidence": null
+  },
+  {
+    "text": " ases",
+    "startMs": 62920,
+    "endMs": 63300,
+    "timestampMs": 63110,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 63300,
+    "endMs": 63540,
+    "timestampMs": 63420,
+    "confidence": null
+  },
+  {
+    "text": " kemampuan",
+    "startMs": 63540,
+    "endMs": 64120,
+    "timestampMs": 63830,
+    "confidence": null
+  },
+  {
+    "text": " pengguna",
+    "startMs": 64120,
+    "endMs": 64580,
+    "timestampMs": 64350,
+    "confidence": null
+  },
+  {
+    "text": " terhadap",
+    "startMs": 64580,
+    "endMs": 65580,
+    "timestampMs": 65080,
+    "confidence": null
+  },
+  {
+    "text": " database.",
+    "startMs": 65580,
+    "endMs": 66000,
+    "timestampMs": 65790,
+    "confidence": null
+  },
+  {
+    "text": " Contohnya,",
+    "startMs": 66300,
+    "endMs": 66880,
+    "timestampMs": 66590,
+    "confidence": null
+  },
+  {
+    "text": " grant",
+    "startMs": 67320,
+    "endMs": 68120,
+    "timestampMs": 67720,
+    "confidence": null
+  },
+  {
+    "text": " itu",
+    "startMs": 68120,
+    "endMs": 68420,
+    "timestampMs": 68270,
+    "confidence": null
+  },
+  {
+    "text": " memberi",
+    "startMs": 68420,
+    "endMs": 68780,
+    "timestampMs": 68600,
+    "confidence": null
+  },
+  {
+    "text": " izin",
+    "startMs": 68780,
+    "endMs": 69120,
+    "timestampMs": 68950,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 69120,
+    "endMs": 69480,
+    "timestampMs": 69300,
+    "confidence": null
+  },
+  {
+    "text": " revoc",
+    "startMs": 69480,
+    "endMs": 70700,
+    "timestampMs": 70090,
+    "confidence": null
+  },
+  {
+    "text": " itu",
+    "startMs": 70700,
+    "endMs": 71020,
+    "timestampMs": 70860,
+    "confidence": null
+  },
+  {
+    "text": " membaca",
+    "startMs": 71020,
+    "endMs": 71960,
+    "timestampMs": 71490,
+    "confidence": null
+  },
+  {
+    "text": " izin.",
+    "startMs": 71960,
+    "endMs": 72740,
+    "timestampMs": 72350,
+    "confidence": null
+  },
+  {
+    "text": " Analogis",
+    "startMs": 73200,
+    "endMs": 73600,
+    "timestampMs": 73400,
+    "confidence": null
+  },
+  {
+    "text": " sederhana",
+    "startMs": 73600,
+    "endMs": 74280,
+    "timestampMs": 73940,
+    "confidence": null
+  },
+  {
+    "text": " untuk",
+    "startMs": 74280,
+    "endMs": 74480,
+    "timestampMs": 74380,
+    "confidence": null
+  },
+  {
+    "text": " membedakan",
+    "startMs": 74480,
+    "endMs": 75320,
+    "timestampMs": 74900,
+    "confidence": null
+  },
+  {
+    "text": " ketiga",
+    "startMs": 75320,
+    "endMs": 75760,
+    "timestampMs": 75540,
+    "confidence": null
+  },
+  {
+    "text": " DDL",
+    "startMs": 75760,
+    "endMs": 76900,
+    "timestampMs": 76330,
+    "confidence": null
+  },
+  {
+    "text": " adalah",
+    "startMs": 76900,
+    "endMs": 77240,
+    "timestampMs": 77070,
+    "confidence": null
+  },
+  {
+    "text": " proses",
+    "startMs": 77240,
+    "endMs": 77620,
+    "timestampMs": 77430,
+    "confidence": null
+  },
+  {
+    "text": " membangun",
+    "startMs": 77620,
+    "endMs": 78180,
+    "timestampMs": 77900,
+    "confidence": null
+  },
+  {
+    "text": " gedung",
+    "startMs": 78180,
+    "endMs": 79060,
+    "timestampMs": 78620,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 79060,
+    "endMs": 79540,
+    "timestampMs": 79300,
+    "confidence": null
+  },
+  {
+    "text": " ruangan.",
+    "startMs": 79540,
+    "endMs": 80660,
+    "timestampMs": 80100,
+    "confidence": null
+  },
+  {
+    "text": " DML",
+    "startMs": 81120,
+    "endMs": 82080,
+    "timestampMs": 81600,
+    "confidence": null
+  },
+  {
+    "text": " adalah",
+    "startMs": 82080,
+    "endMs": 82560,
+    "timestampMs": 82320,
+    "confidence": null
+  },
+  {
+    "text": " aktivitas",
+    "startMs": 82560,
+    "endMs": 83100,
+    "timestampMs": 82830,
+    "confidence": null
+  },
+  {
+    "text": " pengisi",
+    "startMs": 83100,
+    "endMs": 84000,
+    "timestampMs": 83550,
+    "confidence": null
+  },
+  {
+    "text": " memindahkan",
+    "startMs": 84000,
+    "endMs": 84760,
+    "timestampMs": 84380,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 84760,
+    "endMs": 84980,
+    "timestampMs": 84870,
+    "confidence": null
+  },
+  {
+    "text": " mengeluarkan",
+    "startMs": 84980,
+    "endMs": 85640,
+    "timestampMs": 85310,
+    "confidence": null
+  },
+  {
+    "text": " barang",
+    "startMs": 85640,
+    "endMs": 86080,
+    "timestampMs": 85860,
+    "confidence": null
+  },
+  {
+    "text": " dari",
+    "startMs": 86080,
+    "endMs": 86360,
+    "timestampMs": 86220,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 86360,
+    "endMs": 86620,
+    "timestampMs": 86490,
+    "confidence": null
+  },
+  {
+    "text": " ruangan.",
+    "startMs": 86620,
+    "endMs": 87200,
+    "timestampMs": 86910,
+    "confidence": null
+  },
+  {
+    "text": " Sedangkan",
+    "startMs": 87880,
+    "endMs": 88400,
+    "timestampMs": 88140,
+    "confidence": null
+  },
+  {
+    "text": " DCL",
+    "startMs": 88400,
+    "endMs": 89340,
+    "timestampMs": 88870,
+    "confidence": null
+  },
+  {
+    "text": " adalah",
+    "startMs": 89340,
+    "endMs": 89680,
+    "timestampMs": 89510,
+    "confidence": null
+  },
+  {
+    "text": " satpam",
+    "startMs": 89680,
+    "endMs": 90120,
+    "timestampMs": 89900,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 90120,
+    "endMs": 90260,
+    "timestampMs": 90190,
+    "confidence": null
+  },
+  {
+    "text": " mengeluarkan",
+    "startMs": 90260,
+    "endMs": 90680,
+    "timestampMs": 90470,
+    "confidence": null
+  },
+  {
+    "text": " siapa",
+    "startMs": 90680,
+    "endMs": 91160,
+    "timestampMs": 90920,
+    "confidence": null
+  },
+  {
+    "text": " saja",
+    "startMs": 91160,
+    "endMs": 91300,
+    "timestampMs": 91230,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 91300,
+    "endMs": 91580,
+    "timestampMs": 91440,
+    "confidence": null
+  },
+  {
+    "text": " boleh",
+    "startMs": 91580,
+    "endMs": 91820,
+    "timestampMs": 91700,
+    "confidence": null
+  },
+  {
+    "text": " memegang",
+    "startMs": 91820,
+    "endMs": 92320,
+    "timestampMs": 92070,
+    "confidence": null
+  },
+  {
+    "text": " kunci",
+    "startMs": 92320,
+    "endMs": 92720,
+    "timestampMs": 92520,
+    "confidence": null
+  },
+  {
+    "text": " ruangan",
+    "startMs": 92720,
+    "endMs": 93020,
+    "timestampMs": 92870,
+    "confidence": null
+  },
+  {
+    "text": " tersebut.",
+    "startMs": 93020,
+    "endMs": 93600,
+    "timestampMs": 93310,
+    "confidence": null
+  }
+]

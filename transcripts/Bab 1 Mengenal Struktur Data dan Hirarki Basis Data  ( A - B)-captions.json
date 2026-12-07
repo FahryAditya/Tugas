@@ -1,0 +1,1542 @@
+[
+  {
+    "text": "Dan",
+    "startMs": 260,
+    "endMs": 440,
+    "timestampMs": 350,
+    "confidence": null
+  },
+  {
+    "text": " mari",
+    "startMs": 440,
+    "endMs": 600,
+    "timestampMs": 520,
+    "confidence": null
+  },
+  {
+    "text": " kita",
+    "startMs": 600,
+    "endMs": 820,
+    "timestampMs": 710,
+    "confidence": null
+  },
+  {
+    "text": " bahas",
+    "startMs": 820,
+    "endMs": 1340,
+    "timestampMs": 1080,
+    "confidence": null
+  },
+  {
+    "text": " ke",
+    "startMs": 1340,
+    "endMs": 1840,
+    "timestampMs": 1590,
+    "confidence": null
+  },
+  {
+    "text": " bagian",
+    "startMs": 1840,
+    "endMs": 3120,
+    "timestampMs": 2480,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 3120,
+    "endMs": 3360,
+    "timestampMs": 3240,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 3360,
+    "endMs": 3540,
+    "timestampMs": 3450,
+    "confidence": null
+  },
+  {
+    "text": " bagian",
+    "startMs": 3540,
+    "endMs": 3760,
+    "timestampMs": 3650,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 3760,
+    "endMs": 4320,
+    "timestampMs": 4040,
+    "confidence": null
+  },
+  {
+    "text": " mengenal",
+    "startMs": 4320,
+    "endMs": 4780,
+    "timestampMs": 4550,
+    "confidence": null
+  },
+  {
+    "text": " struktur",
+    "startMs": 4780,
+    "endMs": 5280,
+    "timestampMs": 5030,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 5280,
+    "endMs": 5420,
+    "timestampMs": 5350,
+    "confidence": null
+  },
+  {
+    "text": " hidup",
+    "startMs": 5420,
+    "endMs": 5640,
+    "timestampMs": 5530,
+    "confidence": null
+  },
+  {
+    "text": " kebacara",
+    "startMs": 5640,
+    "endMs": 6140,
+    "timestampMs": 5890,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 6140,
+    "endMs": 6540,
+    "timestampMs": 6340,
+    "confidence": null
+  },
+  {
+    "text": " konsep",
+    "startMs": 7400,
+    "endMs": 7860,
+    "timestampMs": 7630,
+    "confidence": null
+  },
+  {
+    "text": " basis",
+    "startMs": 7860,
+    "endMs": 8200,
+    "timestampMs": 8030,
+    "confidence": null
+  },
+  {
+    "text": " data,",
+    "startMs": 8200,
+    "endMs": 8400,
+    "timestampMs": 8300,
+    "confidence": null
+  },
+  {
+    "text": " basis",
+    "startMs": 9140,
+    "endMs": 9460,
+    "timestampMs": 9300,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 9460,
+    "endMs": 9800,
+    "timestampMs": 9630,
+    "confidence": null
+  },
+  {
+    "text": " bukan",
+    "startMs": 9800,
+    "endMs": 9980,
+    "timestampMs": 9890,
+    "confidence": null
+  },
+  {
+    "text": " sebesar",
+    "startMs": 9980,
+    "endMs": 10320,
+    "timestampMs": 10150,
+    "confidence": null
+  },
+  {
+    "text": " kumpulan",
+    "startMs": 10320,
+    "endMs": 10780,
+    "timestampMs": 10550,
+    "confidence": null
+  },
+  {
+    "text": " file",
+    "startMs": 10780,
+    "endMs": 10920,
+    "timestampMs": 10850,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 10920,
+    "endMs": 11040,
+    "timestampMs": 10980,
+    "confidence": null
+  },
+  {
+    "text": " disimpan",
+    "startMs": 11040,
+    "endMs": 11500,
+    "timestampMs": 11270,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 11500,
+    "endMs": 11800,
+    "timestampMs": 11650,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 11800,
+    "endMs": 12160,
+    "timestampMs": 11980,
+    "confidence": null
+  },
+  {
+    "text": " folder",
+    "startMs": 12160,
+    "endMs": 12500,
+    "timestampMs": 12330,
+    "confidence": null
+  },
+  {
+    "text": " melayangkan",
+    "startMs": 12900,
+    "endMs": 13340,
+    "timestampMs": 13120,
+    "confidence": null
+  },
+  {
+    "text": " kumpulan",
+    "startMs": 13340,
+    "endMs": 13820,
+    "timestampMs": 13580,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 13820,
+    "endMs": 13960,
+    "timestampMs": 13890,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 13960,
+    "endMs": 14100,
+    "timestampMs": 14030,
+    "confidence": null
+  },
+  {
+    "text": " memuliki",
+    "startMs": 14100,
+    "endMs": 14660,
+    "timestampMs": 14380,
+    "confidence": null
+  },
+  {
+    "text": " hubungan",
+    "startMs": 14660,
+    "endMs": 15200,
+    "timestampMs": 14930,
+    "confidence": null
+  },
+  {
+    "text": " secara",
+    "startMs": 15200,
+    "endMs": 15640,
+    "timestampMs": 15420,
+    "confidence": null
+  },
+  {
+    "text": " logis,",
+    "startMs": 15640,
+    "endMs": 16120,
+    "timestampMs": 15880,
+    "confidence": null
+  },
+  {
+    "text": " tersimpan",
+    "startMs": 16240,
+    "endMs": 16700,
+    "timestampMs": 16470,
+    "confidence": null
+  },
+  {
+    "text": " secara",
+    "startMs": 16700,
+    "endMs": 16980,
+    "timestampMs": 16840,
+    "confidence": null
+  },
+  {
+    "text": " tertusat",
+    "startMs": 16980,
+    "endMs": 17440,
+    "timestampMs": 17210,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 17580,
+    "endMs": 17760,
+    "timestampMs": 17670,
+    "confidence": null
+  },
+  {
+    "text": " dikelola",
+    "startMs": 17760,
+    "endMs": 18400,
+    "timestampMs": 18080,
+    "confidence": null
+  },
+  {
+    "text": " oleh",
+    "startMs": 18400,
+    "endMs": 18760,
+    "timestampMs": 18580,
+    "confidence": null
+  },
+  {
+    "text": " sistem",
+    "startMs": 18760,
+    "endMs": 18980,
+    "timestampMs": 18870,
+    "confidence": null
+  },
+  {
+    "text": " prakat",
+    "startMs": 18980,
+    "endMs": 19320,
+    "timestampMs": 19150,
+    "confidence": null
+  },
+  {
+    "text": " runak",
+    "startMs": 19320,
+    "endMs": 19520,
+    "timestampMs": 19420,
+    "confidence": null
+  },
+  {
+    "text": " bernama",
+    "startMs": 19520,
+    "endMs": 20100,
+    "timestampMs": 19810,
+    "confidence": null
+  },
+  {
+    "text": " DBMS",
+    "startMs": 20100,
+    "endMs": 21200,
+    "timestampMs": 20650,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 21200,
+    "endMs": 21420,
+    "timestampMs": 21310,
+    "confidence": null
+  },
+  {
+    "text": " disebut",
+    "startMs": 21420,
+    "endMs": 21860,
+    "timestampMs": 21640,
+    "confidence": null
+  },
+  {
+    "text": " dengan",
+    "startMs": 21860,
+    "endMs": 22240,
+    "timestampMs": 22050,
+    "confidence": null
+  },
+  {
+    "text": " dataman",
+    "startMs": 22240,
+    "endMs": 22600,
+    "timestampMs": 22420,
+    "confidence": null
+  },
+  {
+    "text": " sistem",
+    "startMs": 22600,
+    "endMs": 23360,
+    "timestampMs": 22980,
+    "confidence": null
+  },
+  {
+    "text": " seperti",
+    "startMs": 23900,
+    "endMs": 24240,
+    "timestampMs": 24070,
+    "confidence": null
+  },
+  {
+    "text": " MESKL,",
+    "startMs": 24240,
+    "endMs": 25080,
+    "timestampMs": 24660,
+    "confidence": null
+  },
+  {
+    "text": " Postgres,",
+    "startMs": 25240,
+    "endMs": 25720,
+    "timestampMs": 25480,
+    "confidence": null
+  },
+  {
+    "text": " SKL,",
+    "startMs": 25860,
+    "endMs": 27000,
+    "timestampMs": 26430,
+    "confidence": null
+  },
+  {
+    "text": " MongoDB,",
+    "startMs": 27160,
+    "endMs": 28360,
+    "timestampMs": 27760,
+    "confidence": null
+  },
+  {
+    "text": " Oracle",
+    "startMs": 28680,
+    "endMs": 30060,
+    "timestampMs": 29370,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 30060,
+    "endMs": 30620,
+    "timestampMs": 30340,
+    "confidence": null
+  },
+  {
+    "text": " Microsoft",
+    "startMs": 30620,
+    "endMs": 31260,
+    "timestampMs": 30940,
+    "confidence": null
+  },
+  {
+    "text": " SKL.",
+    "startMs": 31260,
+    "endMs": 31640,
+    "timestampMs": 31450,
+    "confidence": null
+  },
+  {
+    "text": " Tanpa",
+    "startMs": 32000,
+    "endMs": 32260,
+    "timestampMs": 32130,
+    "confidence": null
+  },
+  {
+    "text": " BMS,",
+    "startMs": 32260,
+    "endMs": 32900,
+    "timestampMs": 32580,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 33060,
+    "endMs": 33400,
+    "timestampMs": 33230,
+    "confidence": null
+  },
+  {
+    "text": " hanya",
+    "startMs": 33400,
+    "endMs": 33740,
+    "timestampMs": 33570,
+    "confidence": null
+  },
+  {
+    "text": " arsifasif",
+    "startMs": 33740,
+    "endMs": 34500,
+    "timestampMs": 34120,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 34500,
+    "endMs": 34680,
+    "timestampMs": 34590,
+    "confidence": null
+  },
+  {
+    "text": " sulit",
+    "startMs": 34680,
+    "endMs": 34920,
+    "timestampMs": 34800,
+    "confidence": null
+  },
+  {
+    "text": " dicahari",
+    "startMs": 34920,
+    "endMs": 35860,
+    "timestampMs": 35390,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 35860,
+    "endMs": 36020,
+    "timestampMs": 35940,
+    "confidence": null
+  },
+  {
+    "text": " neren",
+    "startMs": 36020,
+    "endMs": 36080,
+    "timestampMs": 36050,
+    "confidence": null
+  },
+  {
+    "text": "-neren",
+    "startMs": 36080,
+    "endMs": 36400,
+    "timestampMs": 36240,
+    "confidence": null
+  },
+  {
+    "text": " rusak.",
+    "startMs": 36400,
+    "endMs": 36800,
+    "timestampMs": 36600,
+    "confidence": null
+  },
+  {
+    "text": " B,",
+    "startMs": 37700,
+    "endMs": 38120,
+    "timestampMs": 37910,
+    "confidence": null
+  },
+  {
+    "text": " hierarchy",
+    "startMs": 38380,
+    "endMs": 38660,
+    "timestampMs": 38520,
+    "confidence": null
+  },
+  {
+    "text": " basis",
+    "startMs": 38660,
+    "endMs": 38960,
+    "timestampMs": 38810,
+    "confidence": null
+  },
+  {
+    "text": " data.",
+    "startMs": 38960,
+    "endMs": 39300,
+    "timestampMs": 39130,
+    "confidence": null
+  },
+  {
+    "text": " Agar",
+    "startMs": 39980,
+    "endMs": 40240,
+    "timestampMs": 40110,
+    "confidence": null
+  },
+  {
+    "text": " komputer",
+    "startMs": 40240,
+    "endMs": 40700,
+    "timestampMs": 40470,
+    "confidence": null
+  },
+  {
+    "text": " dapat",
+    "startMs": 40700,
+    "endMs": 40920,
+    "timestampMs": 40810,
+    "confidence": null
+  },
+  {
+    "text": " membaca",
+    "startMs": 40920,
+    "endMs": 41520,
+    "timestampMs": 41220,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 41520,
+    "endMs": 41760,
+    "timestampMs": 41640,
+    "confidence": null
+  },
+  {
+    "text": " dengan",
+    "startMs": 41760,
+    "endMs": 42120,
+    "timestampMs": 41940,
+    "confidence": null
+  },
+  {
+    "text": " rapi,",
+    "startMs": 42120,
+    "endMs": 42560,
+    "timestampMs": 42340,
+    "confidence": null
+  },
+  {
+    "text": " struktur",
+    "startMs": 42740,
+    "endMs": 43280,
+    "timestampMs": 43010,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 43280,
+    "endMs": 43660,
+    "timestampMs": 43470,
+    "confidence": null
+  },
+  {
+    "text": " disusun",
+    "startMs": 43660,
+    "endMs": 44940,
+    "timestampMs": 44300,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 44940,
+    "endMs": 45540,
+    "timestampMs": 45240,
+    "confidence": null
+  },
+  {
+    "text": " tingkat",
+    "startMs": 45540,
+    "endMs": 45880,
+    "timestampMs": 45710,
+    "confidence": null
+  },
+  {
+    "text": " hierakie.",
+    "startMs": 45880,
+    "endMs": 46480,
+    "timestampMs": 46180,
+    "confidence": null
+  },
+  {
+    "text": " Tingkat",
+    "startMs": 46980,
+    "endMs": 47500,
+    "timestampMs": 47240,
+    "confidence": null
+  },
+  {
+    "text": " paling",
+    "startMs": 47500,
+    "endMs": 47720,
+    "timestampMs": 47610,
+    "confidence": null
+  },
+  {
+    "text": " rendah",
+    "startMs": 47720,
+    "endMs": 48160,
+    "timestampMs": 47940,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 48160,
+    "endMs": 48480,
+    "timestampMs": 48320,
+    "confidence": null
+  },
+  {
+    "text": " bit,",
+    "startMs": 48480,
+    "endMs": 48840,
+    "timestampMs": 48660,
+    "confidence": null
+  },
+  {
+    "text": " ini",
+    "startMs": 49020,
+    "endMs": 49220,
+    "timestampMs": 49120,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 49220,
+    "endMs": 49400,
+    "timestampMs": 49310,
+    "confidence": null
+  },
+  {
+    "text": " terkecil",
+    "startMs": 49400,
+    "endMs": 50080,
+    "timestampMs": 49740,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 50080,
+    "endMs": 50440,
+    "timestampMs": 50260,
+    "confidence": null
+  },
+  {
+    "text": " sistem",
+    "startMs": 50440,
+    "endMs": 50720,
+    "timestampMs": 50580,
+    "confidence": null
+  },
+  {
+    "text": " biner.",
+    "startMs": 50720,
+    "endMs": 51240,
+    "timestampMs": 50980,
+    "confidence": null
+  },
+  {
+    "text": " Biterdiri",
+    "startMs": 51580,
+    "endMs": 52680,
+    "timestampMs": 52130,
+    "confidence": null
+  },
+  {
+    "text": " dari",
+    "startMs": 52680,
+    "endMs": 52940,
+    "timestampMs": 52810,
+    "confidence": null
+  },
+  {
+    "text": " nilai",
+    "startMs": 52940,
+    "endMs": 53520,
+    "timestampMs": 53230,
+    "confidence": null
+  },
+  {
+    "text": " 0",
+    "startMs": 53520,
+    "endMs": 53740,
+    "timestampMs": 53630,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 53740,
+    "endMs": 54120,
+    "timestampMs": 53930,
+    "confidence": null
+  },
+  {
+    "text": " 1.",
+    "startMs": 54120,
+    "endMs": 54440,
+    "timestampMs": 54280,
+    "confidence": null
+  },
+  {
+    "text": " Yang",
+    "startMs": 54980,
+    "endMs": 55140,
+    "timestampMs": 55060,
+    "confidence": null
+  },
+  {
+    "text": " kedua,",
+    "startMs": 55140,
+    "endMs": 55700,
+    "timestampMs": 55420,
+    "confidence": null
+  },
+  {
+    "text": " byte",
+    "startMs": 56080,
+    "endMs": 56460,
+    "timestampMs": 56270,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 56460,
+    "endMs": 56680,
+    "timestampMs": 56570,
+    "confidence": null
+  },
+  {
+    "text": " karakter.",
+    "startMs": 56680,
+    "endMs": 57220,
+    "timestampMs": 56950,
+    "confidence": null
+  },
+  {
+    "text": " Kumpulan",
+    "startMs": 57400,
+    "endMs": 57940,
+    "timestampMs": 57670,
+    "confidence": null
+  },
+  {
+    "text": " 8",
+    "startMs": 57940,
+    "endMs": 58300,
+    "timestampMs": 58120,
+    "confidence": null
+  },
+  {
+    "text": " bit",
+    "startMs": 58300,
+    "endMs": 58480,
+    "timestampMs": 58390,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 58480,
+    "endMs": 58660,
+    "timestampMs": 58570,
+    "confidence": null
+  },
+  {
+    "text": " membantu",
+    "startMs": 58660,
+    "endMs": 59260,
+    "timestampMs": 58960,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 59260,
+    "endMs": 59500,
+    "timestampMs": 59380,
+    "confidence": null
+  },
+  {
+    "text": " karakter",
+    "startMs": 59500,
+    "endMs": 60780,
+    "timestampMs": 60140,
+    "confidence": null
+  },
+  {
+    "text": " huruf,",
+    "startMs": 60780,
+    "endMs": 61500,
+    "timestampMs": 61140,
+    "confidence": null
+  },
+  {
+    "text": " angka",
+    "startMs": 61660,
+    "endMs": 62220,
+    "timestampMs": 61940,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 62220,
+    "endMs": 62620,
+    "timestampMs": 62420,
+    "confidence": null
+  },
+  {
+    "text": " simbol,",
+    "startMs": 62620,
+    "endMs": 62900,
+    "timestampMs": 62760,
+    "confidence": null
+  },
+  {
+    "text": " misalkan",
+    "startMs": 63060,
+    "endMs": 63860,
+    "timestampMs": 63460,
+    "confidence": null
+  },
+  {
+    "text": " A.",
+    "startMs": 63860,
+    "endMs": 64160,
+    "timestampMs": 64010,
+    "confidence": null
+  },
+  {
+    "text": " Dan",
+    "startMs": 64920,
+    "endMs": 65580,
+    "timestampMs": 65250,
+    "confidence": null
+  },
+  {
+    "text": " field",
+    "startMs": 65580,
+    "endMs": 65960,
+    "timestampMs": 65770,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 65960,
+    "endMs": 66300,
+    "timestampMs": 66130,
+    "confidence": null
+  },
+  {
+    "text": " attribute",
+    "startMs": 66300,
+    "endMs": 66660,
+    "timestampMs": 66480,
+    "confidence": null
+  },
+  {
+    "text": " column,",
+    "startMs": 66660,
+    "endMs": 67200,
+    "timestampMs": 66930,
+    "confidence": null
+  },
+  {
+    "text": " kumpulan",
+    "startMs": 67280,
+    "endMs": 67680,
+    "timestampMs": 67480,
+    "confidence": null
+  },
+  {
+    "text": " karakter",
+    "startMs": 67680,
+    "endMs": 67980,
+    "timestampMs": 67830,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 67980,
+    "endMs": 68160,
+    "timestampMs": 68070,
+    "confidence": null
+  },
+  {
+    "text": " memiliki",
+    "startMs": 68180,
+    "endMs": 68640,
+    "timestampMs": 68410,
+    "confidence": null
+  },
+  {
+    "text": " magnet",
+    "startMs": 68640,
+    "endMs": 68940,
+    "timestampMs": 68790,
+    "confidence": null
+  },
+  {
+    "text": " tertentu",
+    "startMs": 68940,
+    "endMs": 69500,
+    "timestampMs": 69220,
+    "confidence": null
+  },
+  {
+    "text": " seperti",
+    "startMs": 69500,
+    "endMs": 70020,
+    "timestampMs": 69760,
+    "confidence": null
+  },
+  {
+    "text": " kolom",
+    "startMs": 70020,
+    "endMs": 70480,
+    "timestampMs": 70250,
+    "confidence": null
+  },
+  {
+    "text": " NIS,",
+    "startMs": 70480,
+    "endMs": 71380,
+    "timestampMs": 70930,
+    "confidence": null
+  },
+  {
+    "text": " NAMA,",
+    "startMs": 71460,
+    "endMs": 71940,
+    "timestampMs": 71700,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 71940,
+    "endMs": 72140,
+    "timestampMs": 72040,
+    "confidence": null
+  },
+  {
+    "text": " ALAMAT.",
+    "startMs": 72140,
+    "endMs": 73000,
+    "timestampMs": 72570,
+    "confidence": null
+  },
+  {
+    "text": " Selanjutnya",
+    "startMs": 73460,
+    "endMs": 74160,
+    "timestampMs": 73810,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 74160,
+    "endMs": 74480,
+    "timestampMs": 74320,
+    "confidence": null
+  },
+  {
+    "text": " RECORD",
+    "startMs": 74480,
+    "endMs": 75140,
+    "timestampMs": 74810,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 75140,
+    "endMs": 75400,
+    "timestampMs": 75270,
+    "confidence": null
+  },
+  {
+    "text": " TUPAL,",
+    "startMs": 75400,
+    "endMs": 76200,
+    "timestampMs": 75800,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 76360,
+    "endMs": 76520,
+    "timestampMs": 76440,
+    "confidence": null
+  },
+  {
+    "text": " sebetulnya",
+    "startMs": 76520,
+    "endMs": 76960,
+    "timestampMs": 76740,
+    "confidence": null
+  },
+  {
+    "text": " BARIS,",
+    "startMs": 76960,
+    "endMs": 77500,
+    "timestampMs": 77230,
+    "confidence": null
+  },
+  {
+    "text": " kumpulan",
+    "startMs": 77640,
+    "endMs": 78140,
+    "timestampMs": 77890,
+    "confidence": null
+  },
+  {
+    "text": " beberapa",
+    "startMs": 78140,
+    "endMs": 78660,
+    "timestampMs": 78400,
+    "confidence": null
+  },
+  {
+    "text": " FILET",
+    "startMs": 78660,
+    "endMs": 78940,
+    "timestampMs": 78800,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 78940,
+    "endMs": 79220,
+    "timestampMs": 79080,
+    "confidence": null
+  },
+  {
+    "text": " saling",
+    "startMs": 79220,
+    "endMs": 79460,
+    "timestampMs": 79340,
+    "confidence": null
+  },
+  {
+    "text": " berkaitan",
+    "startMs": 79460,
+    "endMs": 80200,
+    "timestampMs": 79830,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 80200,
+    "endMs": 80320,
+    "timestampMs": 80260,
+    "confidence": null
+  },
+  {
+    "text": " mempersentasikan",
+    "startMs": 80320,
+    "endMs": 81900,
+    "timestampMs": 81110,
+    "confidence": null
+  },
+  {
+    "text": " 1",
+    "startMs": 81900,
+    "endMs": 82180,
+    "timestampMs": 82040,
+    "confidence": null
+  },
+  {
+    "text": " objek",
+    "startMs": 82180,
+    "endMs": 82520,
+    "timestampMs": 82350,
+    "confidence": null
+  },
+  {
+    "text": " utuh,",
+    "startMs": 82520,
+    "endMs": 83000,
+    "timestampMs": 82760,
+    "confidence": null
+  },
+  {
+    "text": " Misalnya",
+    "startMs": 83440,
+    "endMs": 83940,
+    "timestampMs": 83690,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 83940,
+    "endMs": 84180,
+    "timestampMs": 84060,
+    "confidence": null
+  },
+  {
+    "text": " baris",
+    "startMs": 84180,
+    "endMs": 84540,
+    "timestampMs": 84360,
+    "confidence": null
+  },
+  {
+    "text": " data",
+    "startMs": 84540,
+    "endMs": 84840,
+    "timestampMs": 84690,
+    "confidence": null
+  },
+  {
+    "text": " lengkap",
+    "startMs": 84840,
+    "endMs": 85280,
+    "timestampMs": 85060,
+    "confidence": null
+  },
+  {
+    "text": " memiliki",
+    "startMs": 85280,
+    "endMs": 86640,
+    "timestampMs": 85960,
+    "confidence": null
+  },
+  {
+    "text": " siswa",
+    "startMs": 86640,
+    "endMs": 87500,
+    "timestampMs": 87070,
+    "confidence": null
+  },
+  {
+    "text": " bernama",
+    "startMs": 87500,
+    "endMs": 88140,
+    "timestampMs": 87820,
+    "confidence": null
+  },
+  {
+    "text": " Budi.",
+    "startMs": 88140,
+    "endMs": 88580,
+    "timestampMs": 88360,
+    "confidence": null
+  },
+  {
+    "text": " Dan",
+    "startMs": 89480,
+    "endMs": 89720,
+    "timestampMs": 89600,
+    "confidence": null
+  },
+  {
+    "text": " jatasan",
+    "startMs": 89720,
+    "endMs": 90120,
+    "timestampMs": 89920,
+    "confidence": null
+  },
+  {
+    "text": " lagi",
+    "startMs": 90120,
+    "endMs": 90520,
+    "timestampMs": 90320,
+    "confidence": null
+  },
+  {
+    "text": " ada",
+    "startMs": 90520,
+    "endMs": 91060,
+    "timestampMs": 90790,
+    "confidence": null
+  },
+  {
+    "text": " table",
+    "startMs": 91060,
+    "endMs": 91660,
+    "timestampMs": 91360,
+    "confidence": null
+  },
+  {
+    "text": " atau",
+    "startMs": 91660,
+    "endMs": 92300,
+    "timestampMs": 91980,
+    "confidence": null
+  },
+  {
+    "text": " file.",
+    "startMs": 92300,
+    "endMs": 92520,
+    "timestampMs": 92410,
+    "confidence": null
+  },
+  {
+    "text": " Kumpulan",
+    "startMs": 92840,
+    "endMs": 93380,
+    "timestampMs": 93110,
+    "confidence": null
+  },
+  {
+    "text": " rekor",
+    "startMs": 93380,
+    "endMs": 93700,
+    "timestampMs": 93540,
+    "confidence": null
+  },
+  {
+    "text": " sejenis",
+    "startMs": 93700,
+    "endMs": 94280,
+    "timestampMs": 93990,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 94280,
+    "endMs": 94480,
+    "timestampMs": 94380,
+    "confidence": null
+  },
+  {
+    "text": " disipan",
+    "startMs": 94480,
+    "endMs": 95160,
+    "timestampMs": 94820,
+    "confidence": null
+  },
+  {
+    "text": " dalam",
+    "startMs": 95160,
+    "endMs": 96580,
+    "timestampMs": 95870,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 96580,
+    "endMs": 96740,
+    "timestampMs": 96660,
+    "confidence": null
+  },
+  {
+    "text": " ke",
+    "startMs": 96740,
+    "endMs": 96980,
+    "timestampMs": 96860,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 96980,
+    "endMs": 97180,
+    "timestampMs": 97080,
+    "confidence": null
+  },
+  {
+    "text": " wanstruktur",
+    "startMs": 97180,
+    "endMs": 98440,
+    "timestampMs": 97810,
+    "confidence": null
+  },
+  {
+    "text": " misalnya",
+    "startMs": 98440,
+    "endMs": 98860,
+    "timestampMs": 98650,
+    "confidence": null
+  },
+  {
+    "text": " tabel",
+    "startMs": 98860,
+    "endMs": 99200,
+    "timestampMs": 99030,
+    "confidence": null
+  },
+  {
+    "text": " siswa.",
+    "startMs": 99200,
+    "endMs": 99580,
+    "timestampMs": 99390,
+    "confidence": null
+  },
+  {
+    "text": " Dan",
+    "startMs": 100120,
+    "endMs": 100340,
+    "timestampMs": 100230,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 100340,
+    "endMs": 100760,
+    "timestampMs": 100550,
+    "confidence": null
+  },
+  {
+    "text": " paling",
+    "startMs": 100760,
+    "endMs": 101100,
+    "timestampMs": 100930,
+    "confidence": null
+  },
+  {
+    "text": " tinggi",
+    "startMs": 101100,
+    "endMs": 101800,
+    "timestampMs": 101450,
+    "confidence": null
+  },
+  {
+    "text": " database.",
+    "startMs": 101800,
+    "endMs": 102160,
+    "timestampMs": 101980,
+    "confidence": null
+  },
+  {
+    "text": " Kumpulan",
+    "startMs": 102260,
+    "endMs": 102640,
+    "timestampMs": 102450,
+    "confidence": null
+  },
+  {
+    "text": " berbagai",
+    "startMs": 102640,
+    "endMs": 103160,
+    "timestampMs": 102900,
+    "confidence": null
+  },
+  {
+    "text": " tabel",
+    "startMs": 103160,
+    "endMs": 103440,
+    "timestampMs": 103300,
+    "confidence": null
+  },
+  {
+    "text": " yang",
+    "startMs": 103440,
+    "endMs": 103660,
+    "timestampMs": 103550,
+    "confidence": null
+  },
+  {
+    "text": " saling",
+    "startMs": 103660,
+    "endMs": 103900,
+    "timestampMs": 103780,
+    "confidence": null
+  },
+  {
+    "text": " beralasi",
+    "startMs": 103900,
+    "endMs": 104540,
+    "timestampMs": 104220,
+    "confidence": null
+  },
+  {
+    "text": " untuk",
+    "startMs": 105000,
+    "endMs": 105280,
+    "timestampMs": 105140,
+    "confidence": null
+  },
+  {
+    "text": " membentuk",
+    "startMs": 105280,
+    "endMs": 106120,
+    "timestampMs": 105700,
+    "confidence": null
+  },
+  {
+    "text": " satu",
+    "startMs": 106120,
+    "endMs": 106540,
+    "timestampMs": 106330,
+    "confidence": null
+  },
+  {
+    "text": " sistem",
+    "startMs": 106540,
+    "endMs": 107100,
+    "timestampMs": 106820,
+    "confidence": null
+  },
+  {
+    "text": " informasi",
+    "startMs": 107100,
+    "endMs": 107660,
+    "timestampMs": 107380,
+    "confidence": null
+  },
+  {
+    "text": " utuh,",
+    "startMs": 107660,
+    "endMs": 108040,
+    "timestampMs": 107850,
+    "confidence": null
+  },
+  {
+    "text": " misalnya",
+    "startMs": 108360,
+    "endMs": 109060,
+    "timestampMs": 108710,
+    "confidence": null
+  },
+  {
+    "text": " database",
+    "startMs": 109060,
+    "endMs": 109280,
+    "timestampMs": 109170,
+    "confidence": null
+  },
+  {
+    "text": " sekolah,",
+    "startMs": 109280,
+    "endMs": 109680,
+    "timestampMs": 109480,
+    "confidence": null
+  },
+  {
+    "text": " berisi",
+    "startMs": 110080,
+    "endMs": 110520,
+    "timestampMs": 110300,
+    "confidence": null
+  },
+  {
+    "text": " tabel",
+    "startMs": 110520,
+    "endMs": 110820,
+    "timestampMs": 110670,
+    "confidence": null
+  },
+  {
+    "text": " sisiwa,",
+    "startMs": 110820,
+    "endMs": 111580,
+    "timestampMs": 111200,
+    "confidence": null
+  },
+  {
+    "text": " guru,",
+    "startMs": 111820,
+    "endMs": 112320,
+    "timestampMs": 112070,
+    "confidence": null
+  },
+  {
+    "text": " mata",
+    "startMs": 112500,
+    "endMs": 112680,
+    "timestampMs": 112590,
+    "confidence": null
+  },
+  {
+    "text": " pelajaran,",
+    "startMs": 112680,
+    "endMs": 113640,
+    "timestampMs": 113160,
+    "confidence": null
+  },
+  {
+    "text": " dan",
+    "startMs": 113680,
+    "endMs": 113860,
+    "timestampMs": 113770,
+    "confidence": null
+  },
+  {
+    "text": " nilai.",
+    "startMs": 113860,
+    "endMs": 114280,
+    "timestampMs": 114070,
+    "confidence": null
+  }
+]
